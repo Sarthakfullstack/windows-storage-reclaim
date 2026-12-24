@@ -1,0 +1,11 @@
+# Generated scan artifacts
+*_dirs.csv
+*_largest_files.csv
+*_extensions.csv
+*_inaccessible.txt
+
+# Local scratch / logs
+scratch/
+*.log
+.DS_Store
+Thumbs.db
